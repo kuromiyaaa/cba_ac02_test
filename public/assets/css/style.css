@@ -173,14 +173,14 @@ ol.wp-block-list {
 }
 
 .c-btn._dl {
-  background: #138bbd;
+  background: #e83d1b;
   position: relative;
-  background: #138bbd url(../img/ico_btn.svg) no-repeat center right 1.4641288433vw/0.9516837482vw auto;
+  background: #e83d1b url(../img/ico_btn_contact.svg) no-repeat center right 1.4641288433vw/0.9516837482vw auto;
 }
 
 @media (max-width: 768px) {
   .c-btn._dl {
-    background: #138bbd url(../img/ico_btn.svg) no-repeat center right 8.3333333333vw/4.6875vw auto;
+    background: #e83d1b url(../img/ico_btn_contact.svg) no-repeat center right 8.3333333333vw/4.6875vw auto;
   }
 }
 
@@ -380,7 +380,7 @@ ol.wp-block-list {
 
 .analy-header .c-btn {
   border: 0.1098096633vw solid #fff;
-  background: #138bbd url(../img/ico_btn.svg) no-repeat center right 2.196193265vw/1.756954612vw auto;
+  background: #e83d1b url(../img/ico_btn_contact.svg) no-repeat center right 2.196193265vw/1.756954612vw auto;
   width: 18.6676427526vw;
   border-radius: 4.9780380673vw;
   padding: 0 1.8301610542vw 0.1464128843vw 0;
@@ -390,7 +390,7 @@ ol.wp-block-list {
 @media (max-width: 768px) {
   .analy-header .c-btn {
     font-size: 1rem;
-    background: #138bbd url(../img/ico_btn.svg) no-repeat center right 3.90625vw/4.1666666667vw auto;
+    background: #e83d1b url(../img/ico_btn_contact.svg) no-repeat center right 3.90625vw/4.1666666667vw auto;
     padding: 0 2.6041666667vw 0.2604166667vw 0;
     height: 10.4166666667vw;
     width: 46.875vw;
@@ -791,7 +791,7 @@ form
   height: 5.4904831625vw;
   box-sizing: border-box;
   margin: 0 auto;
-  background: #138bbd;
+  background: #e83d1b;
   border-radius: 5.4904831625vw;
   color: #fff;
   border: 2px solid #000;
